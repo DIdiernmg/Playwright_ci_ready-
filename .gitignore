@@ -1,0 +1,47 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Allure reports and results
+allure-results/
+allure-report/
+
+
+# --- SECURITY (CRÍTICO) ---
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- TESTING ARTIFACTS ---
+# Si grabas videos o capturas fuera de las carpetas por defecto
+*.png
+*.jpg
+*.jpeg
+*.webm
+*.mp4
+
+# --- SYSTEM & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- LOGS & BUILD ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/

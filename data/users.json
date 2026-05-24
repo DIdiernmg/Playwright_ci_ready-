@@ -1,0 +1,12 @@
+
+{
+  "validUser": {
+    "email": "usuario_prueba@ejemplo.com",
+    "password": "password123"
+  },
+  "invalidUser": {
+    "email": "usuario_falso@test.com",
+    "password": "clave_incorrecta",
+    "expectedError": "Incorrect email or password."
+  }
+}
