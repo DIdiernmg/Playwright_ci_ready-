@@ -23,6 +23,7 @@ jobs:
       
     - name: Run Playwright tests
       env:
+        AUTOMATION_PASSWORD: ${{ secrets.AUTOMATION_PASSWORD }}
         USER_EMAIL: ${{ secrets.USER_EMAIL }}
         USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
       run: npx playwright test

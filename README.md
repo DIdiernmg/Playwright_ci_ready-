@@ -80,3 +80,4 @@ El archivo `.github/workflows/playwright.yml` permite que los tests se ejecuten 
 
 ---
 *Desarrollado con ❤️ para asegurar la calidad del software.*
+
