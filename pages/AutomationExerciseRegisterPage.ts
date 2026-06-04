@@ -4,7 +4,8 @@ export class AutomationExerciseRegisterPage {
   private readonly page: Page;
 
   // 🎯 PANTALLA 1: Registro Inicial (Signup)
-  private readonly signupLoginLink = ' Signup / Login';
+  //private readonly signupLoginLink = 'a[href="/login"]';
+  private readonly signupLoginLink = 'Signup / Login';
   private readonly nameInput = 'Name';
   private readonly emailPlaceholder = 'Email Address';
   private readonly signupButton = 'Signup';
